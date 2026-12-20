@@ -1,0 +1,7 @@
+*.csv
+*.pkl
+__pycache__/
+.venv/
+catboost_info/
+.idea/
+*.zip
